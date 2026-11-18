@@ -22,6 +22,10 @@ cross-sectional analysis." *Frontiers in Public Health* 2026; 13 (article 173517
 [doi:10.3389/fpubh.2025.1735170](https://doi.org/10.3389/fpubh.2025.1735170) ·
 [Europe PMC](https://europepmc.org/article/PMC/PMC12815826).
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Dataset
 
 `Data_Sheet_4.csv` is the supplementary file of the article; `PMC12815826-undiagnosed-diabetes.csv`
@@ -242,7 +246,3 @@ cd rngdetect_replay_kit && python replay.py
 ```
 
 **Funding stated** (Funding). "The author(s) declared that financial support was received for this work and/or its publication. Princess Nourah Bint Abdulrahman University Researchers Supporting Project number (PNURSP2025R487), Princess Nourah bint Abdulrahman University, Riyadh, Saudi Arabia."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
